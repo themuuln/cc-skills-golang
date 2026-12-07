@@ -68,6 +68,8 @@ When using sqlx or pgx, refer to the library's official documentation and code e
 - Schema migrations coupled to application code
 - Learning the ORM API is harder than learning SQL, and the abstraction leaks
 
+> **Existing GORM codebases:** do not rewrite GORM to raw SQL as part of an unrelated change. The guidance above is about choosing a library for new code. For models, transactions, associations, soft deletes and migrations in GORM, → See the `gorm-development` skill.
+
 ## Parameterized Queries
 
 ```go
